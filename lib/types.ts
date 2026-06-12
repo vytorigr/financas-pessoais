@@ -63,6 +63,14 @@ export interface Investment {
   created_at: string
 }
 
+export interface CreditCard {
+  id: string
+  user_id: string
+  name: string
+  invoice_amount: number
+  created_at: string
+}
+
 export function formatCurrency(value: number): string {
   return new Intl.NumberFormat('pt-BR', {
     style: 'currency',

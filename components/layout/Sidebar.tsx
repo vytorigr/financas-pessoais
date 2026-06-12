@@ -10,6 +10,7 @@ const navItems = [
   { href: '/goals', label: 'Metas', icon: '◎' },
   { href: '/debts', label: 'Dívidas', icon: '⚠' },
   { href: '/investments', label: 'Investimentos', icon: '↗' },
+  { href: '/faturas', label: 'Faturas', icon: '💳' },
   { href: '/reports', label: 'Relatórios', icon: '📊' },
 ]
 
